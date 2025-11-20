@@ -1,1 +1,0 @@
-console.log("Lee van chinh");
